@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://betorodriguezlorenzo-lgtm.github.io/electricista-cadiz/sitemap.xml
+Sitemap: https://electricistacadiz.es/sitemap.xml
