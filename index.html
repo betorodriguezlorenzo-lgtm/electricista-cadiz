@@ -75,6 +75,26 @@ h1{font-size:clamp(56px,16.4vw,168px);line-height:.9;letter-spacing:-.045em}h1 .
 @media (max-width:430px){
   .zchip{font-size:15px;padding:12px 14px}
 }
+
+/* Bolt/breaker must never cover the name or title (reserved top band). */
+.kick,h1,.areas,.tag,.hero-ctas,.score{position:relative;z-index:2}
+.hero{padding-top:calc(env(safe-area-inset-top,0px) + 132px)}
+.bolt{left:6vw;top:calc(env(safe-area-inset-top,0px) + 16px);width:70px;height:108px;z-index:0;pointer-events:none}
+.brk{right:6vw;top:calc(env(safe-area-inset-top,0px) + 16px);width:min(24vw,88px);z-index:0;pointer-events:none}
+.brk .lb{font-size:9px;letter-spacing:.08em;white-space:nowrap}
+@media (min-width:800px){
+  .hero{padding-top:calc(env(safe-area-inset-top,0px) + 168px)}
+  .bolt{width:90px;height:136px}
+  .brk{width:min(20vw,112px)}
+  .brk .lb{font-size:11px;letter-spacing:.14em}
+}
+@media (max-height:820px){
+  .areas{padding:8px 10px;margin:6px 0}
+  .tag{margin:8px 0 4px}
+  .score{margin-top:8px}
+  .btn-call,.btn-wa,.btn-ghost-sm{margin-top:4px}
+  .hero-ctas{gap:6px;margin-top:0}
+}
 </style><style>/*fix-botones*/.sbar{z-index:2147483000!important;pointer-events:auto!important;-webkit-transform:translateZ(0);transform:translateZ(0)}.sbar a,a[href^="tel:"],a[href*="wa.me"],a[href*="booksy.com"],.fab{position:relative;z-index:1;pointer-events:auto!important;touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:rgba(0,0,0,.15)}.sbar a *,a[href^="tel:"] *,a[href*="wa.me"] *,.fab *{pointer-events:none}#scene,canvas#scene,.grain,#loader,.loader{pointer-events:none!important}.fab{z-index:2147483001!important}</style><script>/*fix-botones*/addEventListener("load",function(){setTimeout(function(){var l=document.getElementById("loader");if(l)l.style.display="none"},2500)})</script><style>#nl-badge-frame,iframe[id*='nl-badge'],iframe[src*='.netlify/']{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;width:0!important;height:0!important}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:8px;top:-80px;z-index:200;background:#ffd4a3;color:#1a0c00;padding:12px 16px;border-radius:10px;font-weight:800;text-decoration:none}.skip:focus{top:8px}
